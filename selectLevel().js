@@ -1,0 +1,1 @@
+javascript:(function(){%20%20%20const%20input%20=%20prompt("Enter%20level%20number");%20%20%20if(input===null)%20return;%20%20%20const%20level%20=%20parseInt(input,10)-1;%20%20%20localStorage.setItem("not-a-robot-level",%20level);%20%20%20alert("Refreshing%20the%20page!");%20%20%20location.reload();%20})();
